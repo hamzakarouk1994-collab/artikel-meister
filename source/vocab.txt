@@ -1,0 +1,789 @@
+# I | 17.09 | Gegenstände im Kursraum
+n der Computer | - | حاسوب
+n der Laptop | -s | حاسوب محمول
+n der Rucksack | ¨-e | حقيبة ظهر
+n der Apfel | ¨- | تفاحة
+n der Ball | ¨-e | كرة
+n der Haartrockner | - | مجفف الشعر
+n der Mülleimer | - | سلة المهملات
+n der Lichtschalter | - | مفتاح الضوء
+n der Tisch | -e | طاولة
+n der Stift | -e | قلم
+n der Bleistift | -e | قلم رصاص
+n der Kugelschreiber | - | قلم حبر جاف
+n der Stuhl | ¨-e | كرسي
+n der Boden | ¨- | أرضية
+n der Fernseher | - | تلفاز
+n der Projektor | -en | جهاز عرض
+n der Schreibtisch | -e | مكتب (طاولة)
+n der Raum | ¨-e | قاعة، غرفة
+n der Kurs | -e | دورة، حصة
+n der Gegenstand | ¨-e | شيء، غرض
+n die Stunde | -n | ساعة (مدة)، حصة
+n die Tasche | -n | حقيبة
+n die Handtasche | -n | حقيبة يد
+n die Waschmaschine | -n | غسالة الملابس
+n die Lampe | -n | مصباح
+n die Wand | ¨-e | جدار
+n die Uhr | -en | ساعة
+n die Armbanduhr | -en | ساعة يد
+n die Steckdose | -n | مقبس كهربائي
+n die Klimaanlage | -n | مكيّف الهواء
+n die Heizung | -en | التدفئة
+n die Flasche | -n | قارورة
+n die Tafel | -n | سبورة
+n die Tür | -en | باب
+n die Sache | -n | شيء، أمر
+n das Tablet | -s | جهاز لوحي
+n das Regal | -e | رف
+n das Dach | ¨-er | سطح البيت
+n das Licht | -er | ضوء
+n das Buch | ¨-er | كتاب
+n das Heft | -e | دفتر
+n das Telefon | -e | هاتف
+n das Handy | -s | هاتف محمول
+n das Fenster | - | نافذة
+n das Bild | -er | صورة، لوحة
+n das Foto | -s | صورة فوتوغرافية
+n das Ding | -e | شيء
+n das Zimmer | - | غرفة
+n das Wort | ¨-er | كلمة
+
+# II | 24.09 | Familie und Zeitangaben
+n der Großvater | ¨- | جد
+n die Großmutter | ¨- | جدة
+n die Großeltern | Pl | الأجداد
+n der Vater | ¨- | أب
+n die Mutter | ¨- | أم
+n die Eltern | Pl | الوالدان
+n der Sohn | ¨-e | ابن
+n die Tochter | ¨- | بنت (ابنة)
+n das Kind | -er | طفل
+n der Bruder | ¨- | أخ
+n die Schwester | -n | أخت
+n die Geschwister | Pl | الإخوة
+n der Enkel | - | حفيد
+n die Enkelin | -nen | حفيدة
+n der Onkel | - | عم، خال
+n die Tante | -n | عمة، خالة
+n der Cousin | -s | ابن العم أو الخال
+n die Cousine | -n | بنت العم أو الخال
+n der Neffe | -n | ابن الأخ أو الأخت
+n die Nichte | -n | بنت الأخ أو الأخت
+n die Familie | -n | عائلة
+n der Junge | -n | ولد
+n das Mädchen | - | فتاة
+n das Baby | -s | رضيع
+n der Hund | -e | كلب
+n der Garten | ¨- | حديقة البيت
+n der Kinderwagen | - | عربة أطفال
+n die Person | -en | شخص
+n die Geschichte | -n | قصة، تاريخ
+n das Märchen | - | حكاية خرافية
+n das Leben | - | حياة
+n der Montag | -e | الإثنين
+n der Dienstag | -e | الثلاثاء
+n der Mittwoch | -e | الأربعاء
+n der Donnerstag | -e | الخميس
+n der Freitag | -e | الجمعة
+n der Samstag | -e | السبت
+n der Sonntag | -e | الأحد
+n der Januar | | يناير
+n der März | | مارس
+n der Juli | | يوليوز
+n der Dezember | | دجنبر
+n der Frühling | -e | الربيع
+n der Sommer | - | الصيف
+n der Herbst | -e | الخريف
+n der Winter | - | الشتاء
+n der Morgen | - | الصباح
+n der Mittag | -e | الظهر
+n der Nachmittag | -e | بعد الظهر
+n der Abend | -e | المساء
+n die Nacht | ¨-e | الليل
+v kennen | hat gekannt | يعرف (شخصاً أو مكاناً)
+v wissen | hat gewusst | يعرف (معلومة)
+v studieren | hat studiert | يدرس في الجامعة
+v sprechen | hat gesprochen | يتكلم
+v leben | hat gelebt | يعيش
+a süß | salzig | حلو
+a klein | groß | صغير
+a lustig | langweilig | مضحك
+a traurig | glücklich | حزين
+a alt | neu | قديم
+a jung | alt | شاب، صغير السن
+a ledig | verheiratet | أعزب
+a geschieden | verheiratet | مطلّق
+
+# III | 26.09 | Satzbau, sein/haben, im Restaurant
+n die Vorspeise | -n | مقبّلات
+n das Hauptgericht | -e | الطبق الرئيسي
+n das Dessert | -s | حلوى (بعد الأكل)
+n der Nachtisch | -e | تحلية
+n der Salat | -e | سلطة
+n die Suppe | -n | حساء
+n die Speisekarte | -n | قائمة الطعام
+n der Burger | - | برغر
+n der Fisch | -e | سمك
+n das Mineralwasser | | ماء معدني
+n die Kohlensäure | | الغاز في المشروبات
+n die Limonade | -n | مشروب غازي
+n der Saft | ¨-e | عصير
+n das Bier | -e | جعة
+n der Wein | -e | نبيذ
+n das Fleisch | | لحم
+n das Rindfleisch | | لحم البقر
+n das Lammfleisch | | لحم الخروف
+n das Hähnchen | - | دجاج
+n der Gast | ¨-e | ضيف، زبون
+n der Kunde | -n | زبون
+n der Kellner | - | نادل
+n die Kellnerin | -nen | نادلة
+n die Rechnung | -en | فاتورة
+n das Trinkgeld | -er | بقشيش
+n der Ruhetag | -e | يوم الإغلاق الأسبوعي
+n der Feiertag | -e | يوم عطلة رسمية
+v nehmen | hat genommen | يأخذ
+v essen | hat gegessen | يأكل
+v bestellen | hat bestellt | يطلب
+v bezahlen | hat bezahlt | يدفع
+v kochen | hat gekocht | يطبخ
+v braten | hat gebraten | يقلي، يشوي
+v backen | hat gebacken | يخبز
+v öffnen | hat geöffnet | يفتح
+v schließen | hat geschlossen | يغلق
+a lecker | fad | لذيذ
+a geöffnet | geschlossen | مفتوح
+
+# IV | 29.09 | Uni, Freizeit, Uhrzeit, Einkaufen
+n das Studium | =Studien | الدراسة الجامعية
+n der Student | -en | طالب
+n die Studentin | -nen | طالبة
+n der Schüler | - | تلميذ
+n die Vorlesung | -en | محاضرة
+n der Unterricht | | درس، تدريس
+n der Dozent | -en | محاضر جامعي
+n der Professor | -en | أستاذ جامعي
+n der Lehrer | - | معلم
+n die Lehrerin | -nen | معلمة
+n das Referat | -e | عرض (بحث)
+n die Präsentation | -en | عرض تقديمي
+n der Vortrag | ¨-e | محاضرة، عرض شفوي
+n die Klausur | -en | امتحان كتابي
+n die Prüfung | -en | امتحان
+n der Test | -s | اختبار
+n der Kommilitone | -n | زميل الدراسة
+n der Kollege | -n | زميل العمل
+n der Termin | -e | موعد
+n der Freund | -e | صديق
+n der Stundenplan | ¨-e | جدول الحصص
+n die Freizeit | | وقت الفراغ
+n die Mensa | =Mensen | مطعم جامعي
+n das Wochenende | -n | عطلة نهاية الأسبوع
+n das Problem | -e | مشكلة
+n das Semester | - | فصل دراسي
+n das Getränk | -e | مشروب
+n die Dose | -n | علبة معدنية
+n die Packung | -en | علبة، عبوة
+n das Glas | ¨-er | كأس، زجاج
+n die Schale | -n | صحن صغير، قشرة
+n der Becher | - | كوب
+n das Stück | -e | قطعة
+n das Frühstück | -e | فطور الصباح
+n das Mittagessen | - | الغداء
+n das Abendessen | - | العشاء
+n die Mahlzeit | -en | وجبة
+n das Brot | -e | خبز
+n die Butter | | زبدة
+n der Käse | - | جبن
+n das Obst | | فواكه
+n das Gemüse | - | خضر
+n die Traube | -n | عنب
+n die Bohne | -n | فاصوليا
+n der Supermarkt | ¨-e | متجر كبير
+n der Markt | ¨-e | سوق
+n der Laden | ¨- | دكان
+n das Geschäft | -e | محل تجاري
+n das Kaufhaus | ¨-er | متجر كبير متعدد الأقسام
+n die Lebensmittel | Pl | المواد الغذائية
+n das Angebot | -e | عرض (تخفيض)
+n der Rabatt | -e | تخفيض
+n die Kasse | -n | صندوق الأداء
+v mögen | hat gemocht | يحب
+v treffen | hat getroffen | يلتقي
+v jobben | hat gejobbt | يعمل عملاً مؤقتاً
+v frühstücken | hat gefrühstückt | يتناول الفطور
+a teuer | günstig | غالٍ
+a voll | leer | ممتلئ
+a gratis | | مجاني
+
+# V | 01.10 | Wochenende, Freizeit und Reisen
+n die Aktivität | -en | نشاط
+n das Hotel | -s | فندق
+n das Museum | =Museen | متحف
+n die Idee | -n | فكرة
+n der Hafen | ¨- | ميناء
+n der Flughafen | ¨- | مطار
+n die Sehenswürdigkeit | -en | معلم سياحي
+n die Stadt | ¨-e | مدينة
+n der Staat | -en | دولة
+n das Land | ¨-er | بلد، بادية
+n die Insel | -n | جزيرة
+n der Berg | -e | جبل
+n der Verkäufer | - | بائع
+n das Meer | -e | بحر
+n der See | -n | بحيرة
+n der Fluss | ¨-e | نهر
+n der Wasserfall | ¨-e | شلال
+n die Brücke | -n | جسر
+n die Kirche | -n | كنيسة
+n der Ausflug | ¨-e | نزهة، رحلة قصيرة
+n die Natur | | الطبيعة
+v unternehmen | hat unternommen | يقوم بـ (نشاط)
+v besichtigen | hat besichtigt | يزور (معلماً)
+v besuchen | hat besucht | يزور
+v spazieren gehen | ist spazieren gegangen | يتنزه مشياً
+a schön | hässlich | جميل
+a interessant | langweilig | مثير للاهتمام
+a attraktiv | | جذاب
+
+# VI | 06.10 | Dativ, Präpositionen, Wetter
+n die Hilfe | -n | مساعدة
+n der Geburtstag | -e | عيد ميلاد
+n die Arbeit | -en | عمل
+n der Strand | ¨-e | شاطئ
+n die Temperatur | -en | درجة الحرارة
+n die Grippe | -n | أنفلونزا
+n die Erkältung | -en | نزلة برد
+n das Pech | | سوء الحظ
+n das Glück | | حظ، سعادة
+n das Wetter | | الطقس
+n die Sonne | -n | شمس
+n der Regen | | مطر
+n der Schnee | | ثلج
+n der Wind | -e | ريح
+n die Blume | -n | زهرة
+n der Zucker | | سكر
+n die Ecke | -n | زاوية
+n der Baum | ¨-e | شجرة
+n die Moschee | -n | مسجد
+n die Straße | -n | شارع
+n der Grund | ¨-e | سبب
+n die Sprache | -n | لغة
+n die Übung | -en | تمرين
+n der Zug | ¨-e | قطار
+v helfen | hat geholfen | يساعد
+v danken | hat gedankt | يشكر
+v gratulieren | hat gratuliert | يهنّئ
+v regnen | hat geregnet | تمطر
+v schneien | hat geschneit | تثلج
+v scheinen | hat geschienen | تُشرق (الشمس)
+v erwarten | hat erwartet | ينتظر، يتوقع
+a kalt | warm | بارد
+a kühl | heiß | منعش البرودة
+a hoch | niedrig | مرتفع
+a gesund | krank | سليم، صحي
+a stark | schwach | قوي
+a einfach | schwierig | سهل، بسيط
+
+# VII | 08.10 | Modalverben
+n die Möglichkeit | -en | إمكانية
+n die Fähigkeit | -en | قدرة
+n die Notwendigkeit | -en | ضرورة
+n die Pflicht | -en | واجب
+n der Plan | ¨-e | خطة
+n die Absicht | -en | نية
+n der Wunsch | ¨-e | رغبة، أمنية
+n der Vorschlag | ¨-e | اقتراح
+n der Beruf | -e | مهنة
+n die Kultur | -en | ثقافة
+n die Bühne | -n | خشبة المسرح
+n der Mechaniker | - | ميكانيكي
+n das Auto | -s | سيارة
+n das Klavier | -e | بيانو
+n die Toilette | -n | مرحاض
+n das Zentrum | =Zentren | مركز
+v können | hat gekonnt | يستطيع
+v müssen | hat gemusst | يجب عليه
+v dürfen | hat gedurft | يُسمح له
+v wollen | hat gewollt | يريد
+v sollen | hat gesollt | ينبغي عليه
+v laufen | ist gelaufen | يجري، يمشي
+v wandern | ist gewandert | يتجول مشياً في الطبيعة
+v reparieren | hat repariert | يُصلح
+v spielen | hat gespielt | يلعب
+v schwimmen | ist geschwommen | يسبح
+v benutzen | hat benutzt | يستعمل
+a schnell | langsam | سريع
+
+# VIII | 10.10 | Satzbau, TeKaMoLo, Datum
+n der Urlaub | -e | عطلة (من العمل)
+n die Ferien | Pl | العطلة (المدرسية)
+n der Koch | ¨-e | طباخ
+n die Probe | -n | تمرين، تجربة
+n der Weg | -e | طريق
+n der Bauer | -n | فلاح
+n der Landwirt | -e | مزارع
+n das Datum | =Daten | تاريخ (يوم)
+v schlafen | hat geschlafen | ينام
+v lernen | hat gelernt | يتعلم
+v arbeiten | hat gearbeitet | يعمل
+a spannend | langweilig | مشوّق
+a richtig | falsch | صحيح
+
+# IX | 13.10 | Freizeit und Hobbys
+n der Blick | -e | نظرة، منظر
+n das Brett | -er | لوح
+n das Hobby | -s | هواية
+n der Lauf | ¨-e | جري
+n der Fußball | ¨-e | كرة القدم
+n die Mannschaft | -en | فريق
+n die Suche | -n | بحث
+n die Tour | -en | جولة
+n das Interesse | -n | اهتمام
+n das Kino | -s | سينما
+n das Tennis | | التنس
+v suchen | hat gesucht | يبحث
+v fahren | ist gefahren | يسافر، يقود
+v lesen | hat gelesen | يقرأ
+v treiben | hat getrieben | يمارس (رياضة)
+a regelmäßig | unregelmäßig | منتظم
+a männlich | weiblich | مذكّر، رجالي
+
+# X | 15.10 | Wer? Was? – trennbare Verben
+n der Besucher | - | زائر
+n die Farbe | -n | لون
+n die Stimme | -n | صوت
+n die Nummer | -n | رقم
+n der Nachteil | -e | عيب، سلبية
+n der Vorteil | -e | ميزة، إيجابية
+n die Halle | -n | قاعة كبيرة
+n das Training | -s | تدريب
+n der Sport | | رياضة
+n der Platz | ¨-e | مكان، ساحة
+n das Ziel | -e | هدف
+n die Chance | -n | فرصة
+n die Gelegenheit | -en | مناسبة، فرصة
+n der Mitarbeiter | - | موظف، زميل
+v wählen | hat gewählt | يختار، ينتخب
+v bringen | hat gebracht | يُحضر
+v holen | hat geholt | يجلب
+v anrufen | hat angerufen | يتصل هاتفياً
+v anprobieren | hat anprobiert | يقيس (ملابس)
+v ausprobieren | hat ausprobiert | يجرّب
+v stattfinden | hat stattgefunden | يُقام، يحدث
+v anfangen | hat angefangen | يبدأ
+v beginnen | hat begonnen | يبدأ
+v aufstehen | ist aufgestanden | ينهض من النوم
+v aufwachen | ist aufgewacht | يستيقظ
+v mitnehmen | hat mitgenommen | يأخذ معه
+v mitmachen | hat mitgemacht | يشارك
+v bleiben | ist geblieben | يبقى
+a fit | müde | في لياقة
+a dumm | klug | غبي
+
+# XI | 17.10 | Die Zeitformen – das Perfekt
+n das Blut | | دم
+n der Gewinn | -e | ربح، فوز
+n der Applaus | | تصفيق
+n der Sieger | - | فائز
+n die Motivation | -en | تحفيز
+n die Strecke | -n | مسافة، مسار
+n das Publikum | | الجمهور
+n das Gefühl | -e | شعور
+n das Mal | -e | مرة
+v machen | hat gemacht | يفعل
+v haben | hat gehabt | يملك
+v sein | ist gewesen | يكون
+v feiern | hat gefeiert | يحتفل
+v schaffen | hat geschafft | ينجح في، ينجز
+v gewinnen | hat gewonnen | يفوز
+v klappen | hat geklappt | ينجح (الأمر)
+v siegen | hat gesiegt | ينتصر
+v trainieren | hat trainiert | يتدرب
+v motivieren | hat motiviert | يحفّز
+v starten | ist gestartet | ينطلق
+v teilnehmen | hat teilgenommen | يشارك
+v abholen | hat abgeholt | يأخذ (من مكان)
+v anbieten | hat angeboten | يعرض، يقدّم
+a zufrieden | unzufrieden | راضٍ
+
+# XII | 20.10 | dass-Sätze, Wohnung, formelle E-Mail
+n die Küche | -n | مطبخ
+n der Kühlschrank | ¨-e | ثلاجة
+n der Herd | -e | موقد
+n der Ofen | ¨- | فرن
+n der Geschirrspüler | - | غسالة الصحون
+n der Topf | ¨-e | قِدر
+n die Schüssel | -n | زبدية، وعاء
+n der Teller | - | صحن
+n das Messer | - | سكين
+n der Löffel | - | ملعقة
+n die Gabel | -n | شوكة
+n das Wohnzimmer | - | غرفة الجلوس
+n das Sofa | -s | أريكة
+n der Sessel | - | كرسي بذراعين
+n der Teppich | -e | زربية
+n das Schlafzimmer | - | غرفة النوم
+n das Bett | -en | سرير
+n die Matratze | -n | فراش، مرتبة
+n das Kissen | - | وسادة
+n die Decke | -n | غطاء، سقف الغرفة
+n der Kleiderschrank | ¨-e | خزانة الملابس
+n der Nachttisch | -e | طاولة بجانب السرير
+n die Kommode | -n | خزانة بأدراج
+n der Spiegel | - | مرآة
+n das Bad | ¨-er | حمام
+n die Unterkunft | ¨-e | مكان السكن
+n die Heimat | | الوطن
+n das Formular | -e | استمارة
+n die Möbel | Pl | الأثاث
+n der Haushalt | -e | شؤون البيت
+n der Müll | | قمامة
+n die Anzeige | -n | إعلان
+n die Antwort | -en | جواب
+v denken | hat gedacht | يفكر
+v sitzen | hat gesessen | يجلس
+v einrichten | hat eingerichtet | يؤثث
+v putzen | hat geputzt | ينظف
+v aufräumen | hat aufgeräumt | يرتب
+v einkaufen | hat eingekauft | يتسوق
+v vergessen | hat vergessen | ينسى
+v verbringen | hat verbracht | يقضي (وقتاً)
+v erreichen | hat erreicht | يصل إلى
+v sehen | hat gesehen | يرى
+v glauben | hat geglaubt | يعتقد
+v finden | hat gefunden | يجد
+v hören | hat gehört | يسمع
+v ausfüllen | hat ausgefüllt | يملأ (استمارة)
+a nass | trocken | مبلل
+a möbliert | unmöbliert | مؤثث
+
+# XIII | 24.10 | Imperativ und Vorschläge
+n der Waschsalon | -s | مغسلة عمومية
+n die Atmosphäre | -n | جو، أجواء
+n die Kantine | -n | مقصف
+n die Wäsche | | الغسيل
+n die Wäscherei | -en | مصبنة
+n die Stimmung | -en | مزاج، جو
+n das Café | -s | مقهى
+n das Gebäude | - | بناية
+n das Haus | ¨-er | منزل
+n die Kuppel | -n | قبة
+n der Turm | ¨-e | برج
+n die Spitze | -n | قمة، رأس
+n die Reise | -n | سفر، رحلة
+n die Anweisung | -en | أمر، تعليمات
+n die Anleitung | -en | دليل الاستعمال
+n der Text | -e | نص
+n das Gespräch | -e | حوار
+n die E-Mail | -s | بريد إلكتروني
+n die Zustimmung | -en | موافقة
+n die Ablehnung | -en | رفض
+v waschen | hat gewaschen | يغسل
+v versuchen | hat versucht | يحاول
+v eingeben | hat eingegeben | يُدخل (بيانات)
+v trinken | hat getrunken | يشرب
+v schreiben | hat geschrieben | يكتب
+v organisieren | hat organisiert | ينظّم
+a nah | weit | قريب
+
+# XIV | 03.11 | Wegbeschreibung
+n das Krankenhaus | ¨-er | مستشفى
+n die Gasse | -n | زقاق
+n die Ampel | -n | إشارة المرور
+n die Kreuzung | -en | مفترق الطرق
+n die Seite | -n | جانب، صفحة
+n das Rathaus | ¨-er | البلدية
+n die Post | | البريد
+n die Polizeiwache | -n | مركز الشرطة
+n der Kreisverkehr | -e | دوّار
+n die Ausfahrt | -en | مخرج (طريق)
+n die Tankstelle | -n | محطة البنزين
+n das Einkaufszentrum | =Einkaufszentren | مركز تجاري
+n die Uni | -s | جامعة
+n das Fitnessstudio | -s | قاعة رياضة
+n die Bibliothek | -en | مكتبة
+n die Kneipe | -n | حانة
+v abbiegen | ist abgebogen | ينعطف
+v weitergehen | ist weitergegangen | يواصل المشي
+
+# XV | 05.11 | Possessivartikel, Dativ + Akkusativ
+n das Medikament | -e | دواء
+n der Arzt | ¨-e | طبيب
+n der Patient | -en | مريض
+n die Grammatik | -en | قواعد اللغة
+n die Party | -s | حفلة
+n die Folge | -n | نتيجة، عاقبة
+v verschreiben | hat verschrieben | يصف (دواء)
+v schenken | hat geschenkt | يُهدي
+v erklären | hat erklärt | يشرح
+v antworten | hat geantwortet | يجيب
+
+# XVI | 12.11 | Bildbeschreibung, Verben mit Dativ, Einladung
+n der Kuchen | - | كعكة
+n die Torte | -n | تورتة
+n der Hintergrund | ¨-e | خلفية
+n der Luftballon | -s | بالون
+n das Kleid | -er | فستان
+n das Hemd | -en | قميص
+n die Hose | -n | سروال
+n die Einladung | -en | دعوة
+n die Zusage | -n | قبول (دعوة)
+n die Absage | -n | اعتذار، رفض
+n das Geschenk | -e | هدية
+n die Ordnung | | نظام، ترتيب
+n der Nachbar | -n | جار
+v gefallen | hat gefallen | يُعجِب
+v schmecken | hat geschmeckt | له مذاق، يعجبه (الأكل)
+v einladen | hat eingeladen | يدعو
+v vermissen | hat vermisst | يشتاق إلى
+v hoffen | hat gehofft | يأمل
+v übernachten | hat übernachtet | يبيت
+v gehören | hat gehört | يملكه، ينتمي
+v passieren | ist passiert | يحدث
+v tragen | hat getragen | يحمل، يرتدي
+v aussehen | hat ausgesehen | يبدو
+a laut | leise | صاخب، عالٍ
+a pünktlich | unpünktlich | دقيق في الموعد
+
+# XVII | 14.11 | Präpositionen mit Dativ
+n das Besteck | -e | أدوات الأكل
+n das Geschirr | | الأواني
+n die Oma | -s | جدّة
+n der Ring | -e | خاتم
+n das Gold | | ذهب
+n das Papier | -e | ورق
+n die Liebe | | حب
+n die Wut | | غضب
+n die Schweiz | | سويسرا
+n der Norden | | الشمال
+n der Süden | | الجنوب
+n der Osten | | الشرق
+n der Westen | | الغرب
+v geben | hat gegeben | يعطي
+v fliegen | ist geflogen | يطير، يسافر بالطائرة
+v heiraten | hat geheiratet | يتزوج
+
+# XVIII | 17.11 | Zusage/Absage, Adjektivdeklination, Genitiv
+n der Mann | ¨-er | رجل
+n die Frau | -en | امرأة
+n die Nachbarin | -nen | جارة
+n das Abendkleid | -er | فستان سهرة
+n der Friseur | -e | حلاق
+n der Anzug | ¨-e | بذلة
+n die Zeit | -en | وقت
+v wünschen | hat gewünscht | يتمنى
+v sich freuen | hat sich gefreut | يفرح
+a nett | unfreundlich | لطيف
+a frech | brav | وقح، شقي
+a fleißig | faul | مجتهد
+
+# XIX | 19.11 | Feste und Bräuche
+n der Tod | -e | موت
+n das Kreuz | -e | صليب
+n die Ernte | -n | حصاد
+n die Kirsche | -n | كرز
+n das Dorf | ¨-er | قرية
+n das Fest | -e | عيد، احتفال
+n die Feierlichkeit | -en | احتفال رسمي
+n der Brauch | ¨-e | عادة، عُرف
+n die Sitte | -n | تقليد
+n der Mond | -e | قمر
+n der Vollmond | -e | بدر
+n der Mund | ¨-er | فم
+v ernten | hat geerntet | يحصد
+v sich erinnern | hat sich erinnert | يتذكر
+
+# XX | 24.11 | Wohnen und Miete, Komparativ
+n die Miete | -n | الكراء
+n die Kaltmiete | -n | الكراء بدون مصاريف
+n die Warmmiete | -n | الكراء مع المصاريف
+n die Nebenkosten | Pl | المصاريف الإضافية
+n die Kaution | -en | الضمانة
+n der Mieter | - | مستأجر
+n der Vermieter | - | مؤجّر
+n der Makler | - | سمسار
+v mieten | hat gemietet | يكتري
+v vermieten | hat vermietet | يؤجّر
+v umziehen | ist umgezogen | ينتقل إلى مسكن آخر
+v einziehen | ist eingezogen | يسكن (مسكناً جديداً)
+v ausziehen | ist ausgezogen | يغادر المسكن
+a sauber | schmutzig | نظيف
+
+# XXI | 28.11 | Possessivpronomen, wo? / wohin?
+n die Liste | -n | قائمة
+v liegen | hat gelegen | يوجد (مستلقياً)
+v legen | hat gelegt | يضع (أفقياً)
+v stehen | hat gestanden | يقف، يوجد (واقفاً)
+v stellen | hat gestellt | يضع (واقفاً)
+v hängen | hat gehangen | معلّق
+v sich setzen | hat sich gesetzt | يجلس (حركة)
+v erziehen | hat erzogen | يربّي
+
+# XXII | 01.12 | Gründe nennen
+n der Park | -s | حديقة عامة
+n der Dom | -e | كاتدرائية
+n die Nähe | | القرب
+n die Armut | | الفقر
+n das Geld | -er | مال
+v rennen | ist gerannt | يركض
+
+# XXIII | 03.12 | Reflexive Verben
+n die Jacke | -n | سترة
+n der Lärm | | ضجيج
+n die Ausbildung | -en | تكوين مهني
+n die Firma | =Firmen | شركة
+n der Bus | -se | حافلة
+v sich interessieren | hat sich interessiert | يهتم
+v sich entscheiden | hat sich entschieden | يقرر، يختار
+v sich bedanken | hat sich bedankt | يشكر
+v sich entschuldigen | hat sich entschuldigt | يعتذر
+v sich vorstellen | hat sich vorgestellt | يقدّم نفسه، يتخيل
+v sich ansehen | hat sich angesehen | يشاهد
+v sich beschweren | hat sich beschwert | يشتكي
+v sich irren | hat sich geirrt | يخطئ
+v sich bewerben | hat sich beworben | يقدّم طلب عمل
+v sich kümmern | hat sich gekümmert | يعتني بـ
+v sich beschäftigen | hat sich beschäftigt | ينشغل بـ
+v sich befinden | hat sich befunden | يوجد
+v sich fühlen | hat sich gefühlt | يشعر
+v sich ärgern | hat sich geärgert | يغضب
+v sich unterhalten | hat sich unterhalten | يتحادث
+v sich beeilen | hat sich beeilt | يستعجل
+v sich informieren | hat sich informiert | يستعلم
+v sich melden | hat sich gemeldet | يتصل، يسجّل حضوره
+v duschen | hat geduscht | يستحم
+v kaufen | hat gekauft | يشتري
+
+# XXIV | 08.12 | Häufigkeit, Dialekte, wenn-Sätze
+n die Literatur | -en | أدب
+n das Lied | -er | أغنية
+n der Alltag | | الحياة اليومية
+n der Klang | ¨-e | نغمة، صوت
+n die Region | -en | منطقة، جهة
+n die Hälfte | -n | نصف
+n die Mundart | -en | لهجة محلية
+n die Erzählung | -en | حكاية
+n der Witz | -e | نكتة
+n die Übersetzung | -en | ترجمة
+n der Dialekt | -e | لهجة
+n die Tradition | -en | تقليد
+n die Bedingung | -en | شرط
+n der Hunger | | جوع
+n der Zins | -en | فائدة بنكية
+n das Konto | =Konten | حساب بنكي
+n die Überweisung | -en | تحويل بنكي
+v lachen | hat gelacht | يضحك
+v erzählen | hat erzählt | يحكي
+v übersetzen | hat übersetzt | يترجم
+v verwenden | hat verwendet | يستعمل
+v anlegen | hat angelegt | يستثمر (مالاً)
+v überweisen | hat überwiesen | يحوّل (مالاً)
+v eröffnen | hat eröffnet | يفتح (حساباً، محلاً)
+v abheben | hat abgehoben | يسحب (مالاً)
+a kurzfristig | langfristig | قصير المدى
+
+# XXV | 14.12 | Temporalsätze mit als und wenn
+n das Instrument | -e | آلة موسيقية
+v ablehnen | hat abgelehnt | يرفض
+
+# XXVI | 15.12 | Beim Arzt, seitdem und bis
+n die Praxis | =Praxen | عيادة
+n die Versicherung | -en | تأمين
+n die Krankenkasse | -n | صندوق التأمين الصحي
+n die Versichertenkarte | -n | بطاقة التأمين
+n das Fieber | | حمّى
+n der Magen | ¨- | معدة
+n der Schmerz | -en | ألم
+n das Gefängnis | -se | سجن
+n der Dieb | -e | لص
+n die Birne | -n | إجاص، مصباح كهربائي
+n der Kern | -e | نواة
+n die Wahrheit | -en | حقيقة
+n die Pfeife | -n | غليون، صفارة
+n die Gesundheit | | الصحة
+n die Krankheit | -en | مرض
+n die Beschwerde | -n | شكوى
+n der Vertrag | ¨-e | عقد
+v bieten | hat geboten | يقدّم، يعرض
+v beten | hat gebetet | يصلّي
+v bitten | hat gebeten | يطلب
+v stehlen | hat gestohlen | يسرق
+v messen | hat gemessen | يقيس
+v versichern | hat versichert | يؤمّن
+v wehtun | hat wehgetan | يؤلم
+v ziehen | ist gezogen | ينتقل (للسكن)
+v abschließen | hat abgeschlossen | يُبرم (عقداً)، يُقفل
+a arm | reich | فقير
+
+# XXVII | 19.12 | Infinitivsätze mit zu
+n die Lust | | رغبة
+n die Angst | ¨-e | خوف
+n der Spaß | ¨-e | متعة
+n die Politik | | السياسة
+n das Flugzeug | -e | طائرة
+v versprechen | hat versprochen | يَعِد
+v verbieten | hat verboten | يمنع
+v erlauben | hat erlaubt | يسمح
+v aufhören | hat aufgehört | يتوقف
+v vorschlagen | hat vorgeschlagen | يقترح
+v beschließen | hat beschlossen | يقرر
+a wichtig | unwichtig | مهم
+
+# XXVIII | 22.12 | Präsentation, indirekte Fragen
+n die Information | -en | معلومة
+n das Abitur | | الباكالوريا
+n der Forscher | - | باحث
+n die Forschung | -en | بحث علمي
+n der Körper | - | جسم
+n die Attraktion | -en | معلم جذب
+n die Figur | -en | قوام، شخصية
+n das Organ | -e | عضو (في الجسم)
+n die Begleitung | -en | مرافقة
+n die Erinnerung | -en | ذكرى
+n die Diät | -en | حمية
+n die Müdigkeit | | تعب
+n die Strahlung | -en | إشعاع
+n die Entdeckung | -en | اكتشاف
+n das Experiment | -e | تجربة علمية
+v profitieren | hat profitiert | يستفيد
+v begleiten | hat begleitet | يرافق
+v einhalten | hat eingehalten | يلتزم بـ
+v entdecken | hat entdeckt | يكتشف
+v erfahren | hat erfahren | يعلم بـ، يعرف
+
+# XXIX | 24.12 | Reisen und Kleidung
+n der Bahnhof | ¨-e | محطة القطار
+n die Sonnenbrille | -n | نظارة شمسية
+n der Koffer | - | حقيبة سفر
+n die Kamera | -s | كاميرا
+n der Kompass | -e | بوصلة
+n der Sonnenschutz | | واقي الشمس
+n der Stadtplan | ¨-e | خريطة المدينة
+n das Schiff | -e | سفينة
+n das Wohnmobil | -e | منزل متنقل
+n die Fahrkarte | -n | تذكرة (قطار، حافلة)
+n die Gegend | -en | منطقة، ناحية
+n das Ticket | -s | تذكرة
+n das Taxi | -s | سيارة أجرة
+n das Restaurant | -s | مطعم
+n der Monat | -e | شهر
+n die Woche | -n | أسبوع
+n die Größe | -n | مقاس، حجم
+n der Rock | ¨-e | تنورة
+n die Bluse | -n | بلوزة
+n der Mantel | ¨- | معطف
+n der Pullover | - | كنزة
+n die Wolle | | صوف
+n die Baumwolle | | قطن
+v reservieren | hat reserviert | يحجز
+v fotografieren | hat fotografiert | يصوّر
+v sparen | hat gespart | يدّخر
+v ausgeben | hat ausgegeben | ينفق
+v genießen | hat genossen | يستمتع بـ
+v abfahren | ist abgefahren | ينطلق (القطار)
+v ankommen | ist angekommen | يصل
+v reisen | ist gereist | يسافر
+a toll | | رائع
+a atemberaubend | | يخطف الأنفاس
